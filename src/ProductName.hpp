@@ -14,12 +14,12 @@
  */
 
 #ifndef PRODUCT_NAME
-#define PRODUCT_NAME "XCSoar"
+#define PRODUCT_NAME "Zilab Avionics"
 #endif
 
 /* Lowercase version for file paths and Unix conventions */
 #ifndef PRODUCT_NAME_LC
-#define PRODUCT_NAME_LC "xcsoar"
+#define PRODUCT_NAME_LC "zilabavionics"
 #endif
 
 /* ASCII version for help text and logging */
